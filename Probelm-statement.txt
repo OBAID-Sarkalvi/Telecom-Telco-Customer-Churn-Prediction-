@@ -1,0 +1,27 @@
+Problem statement
+
+A telecommunications company is experiencing a growing number of customers discontinuing its services.
+
+Customer cancellations result in revenue losses and increased customer acquisition costs.
+
+The company has provided historical customer information, including demographics, subscribed services, contract types, payment methods, and billing information.
+
+Your task is to develop a machine-learning model that predicts whether a customer is likely to leave the company.
+
+Your objective is to build a reliable classification model that identifies customers at risk of leaving while providing interpretable insights into the factors influencing customer churn.
+
+Target variable: Churn
+- Yes: Customer leaves the company.
+- No: Customer remains with the company.
+---------------------------------------------------------------------------------------------------------------------------
+Treat the following as your official practice instructions.
+Task	Requirement
+1. Data understanding	Explore columns, data types and distributions
+2. Data cleaning	Handle missing values, duplicates and incorrect types
+3. EDA	Identify patterns associated with churn
+4. Feature engineering	Create useful predictive features
+5. Preprocessing	Encode categorical variables and scale where appropriate
+6. Model development	Train and compare classification models
+7. Evaluation	Evaluate performance on unseen data
+8. Interpretability	Explain the most influential features
+9. Prediction	Generate predictions in the required format
